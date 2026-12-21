@@ -1,5 +1,8 @@
 # AI Career Agent
 
+**[Portfolio case study](https://raj-aryan-portfolio-nine.vercel.app/#case-ai-career-agent)** · Local desktop alpha; no public hosted application is verified.
+
+
 AI Career Agent is being built as a local-first desktop assistant for job discovery, eligibility review, explainable matching, application preparation, and application tracking.
 
 ## Current implementation
